@@ -1,0 +1,13 @@
+{
+  "author": ["you"],
+  "name": "EdgeSpeech",
+  "short": "Text to speech in voice chat using Edge voices. Briefly interrupts music.",
+  "description": "Speak in voice chat with /tts through Red's Audio cog, with an optional voice picked from an autocomplete list. Pauses the current song, speaks, then resumes it.",
+  "install_msg": "Requires the Audio cog. Run `[p]slash enablecog edgespeech` and `[p]slash sync` to get the /tts command.",
+  "requirements": ["edge-tts"],
+  "min_bot_version": "3.5.0",
+  "min_python_version": [3, 10, 0],
+  "tags": ["tts", "voice", "edge", "slash", "audio"],
+  "type": "COG",
+  "end_user_data_statement": "This cog does not store any user data."
+}
