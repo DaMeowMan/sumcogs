@@ -1,0 +1,27 @@
+{
+  "author": [
+    "you"
+  ],
+  "name": "YtPlay",
+  "short": "/play youtube and /play file: play from the server's music folder or YouTube, with a 1-10% volume option.",
+  "description": "/play youtube takes search words or a link (it detects which) and shows songs already on the server first, then YouTube results. /play file lets you pick a song from the music folder in a dropdown. Songs already downloaded play from disk (matched by a hidden YouTube id tag embedded in each file); everything else is downloaded with yt-dlp (QuickJS runtime, best audio only, optional SOCKS5 proxy) with live progress, tagged, and queued with Audio's own play command.",
+  "install_msg": "Unload audioslash first (it also has /play). Needs the Audio cog and a QuickJS binary; ffmpeg + ffprobe are optional but needed for the embedded tags. Run `[p]slash enablecog ytplay`, `[p]slash sync`, then `[p]ytcheck`.",
+  "requirements": [
+    "yt-dlp[default]"
+  ],
+  "min_bot_version": "3.5.0",
+  "min_python_version": [
+    3,
+    10,
+    0
+  ],
+  "tags": [
+    "audio",
+    "yt-dlp",
+    "youtube",
+    "music",
+    "slash"
+  ],
+  "type": "COG",
+  "end_user_data_statement": "This cog does not store any user data. Downloaded audio files are saved in the Audio cog's localtracks folder."
+}

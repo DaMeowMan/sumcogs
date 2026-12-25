@@ -1,0 +1,13 @@
+{
+  "author": ["you"],
+  "name": "DailyHoliday",
+  "short": "Posts \"Hey, it's <holiday>!\" every morning at 8 AM when there's a holiday or fun day.",
+  "description": "Keeps a small database of holidays and fun observances (about 250 built in, add your own) and posts a themed message in one channel each morning. It only wakes up once a day, remembers what it already posted, and catches up if the bot was down at 8 AM.",
+  "install_msg": "Set the channel with `[p]holiday channel`, check `[p]holiday status`, and try `[p]holiday preview 03-14`.",
+  "requirements": ["tzdata"],
+  "min_bot_version": "3.5.0",
+  "min_python_version": [3, 9, 0],
+  "tags": ["holidays", "daily", "announcements", "calendar"],
+  "type": "COG",
+  "end_user_data_statement": "This cog does not store any user data."
+}
